@@ -1,1 +1,9 @@
-.venv
+@"
+.venv/
+__pycache__/
+.env
+profiles.yml
+target/
+logs/
+dbt_packages/
+"@ | Add-Content .gitignore
